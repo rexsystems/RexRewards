@@ -1,0 +1,26 @@
+{
+  "name": "RexRewards",
+  "repo": "rexsystems/RexRewards",
+  "description": "Daily, weekly, and one-time reward menus",
+  "category": "gameplay",
+  "keywords": [
+    "rewards",
+    "daily",
+    "menu",
+    "streak"
+  ],
+  "tags": [
+    "SUPPORTS_FOLIA"
+  ],
+  "files": [
+    {
+      "glob": "target/*.jar",
+      "platforms": [
+        "PAPER"
+      ]
+    }
+  ],
+  "min_versions": {
+    "PAPER": "1.21"
+  }
+}
